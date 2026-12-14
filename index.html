@@ -160,7 +160,7 @@
           <h3>Cartão Interativo de Natal</h3>
           <p>Página animada com CSS e JavaScript puro, contendo efeitos visuais de neve e sintetizador de áudio nativo no navegador.</p>
         </div>
-        <!DOCTYPE html>
+       <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
@@ -382,7 +382,6 @@
       display: none;
     }
 
-    /* Estilos exclusivos para quando exportar/imprimir em PDF */
     @media print {
       body {
         background-color: #ffffff;
@@ -544,14 +543,12 @@
 
       if (texto === "") return;
 
+      tarefas.push({ texto, categoria, feito: false });
+      input.value = "";
+      salvarERenderizar();
+    }
 
-      </div>
-    </section>
 
-    <div class="botoes">
-      <a href="https://github.com" target="_blank" class="btn btn-github">Meu GitHub</a>
-      <a href="mailto:ads.angel.1984@gmail.com" class="btn btn-email">Entrar em Contato</a>
-    </div>
 
     <footer>
       Desenvolvido por Angel Borba • 2026
