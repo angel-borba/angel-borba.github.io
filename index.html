@@ -167,11 +167,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Checklist Técnico | Angel Borba</title>
   <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       background-color: #0b1120;
@@ -192,25 +188,10 @@
       height: fit-content;
       margin-top: 20px;
     }
-    header {
-      text-align: center;
-      margin-bottom: 24px;
-    }
-    h1 {
-      font-size: 24px;
-      color: #38bdf8;
-      margin-bottom: 6px;
-    }
-    .subtitulo {
-      font-size: 14px;
-      color: #94a3b8;
-    }
-    .info-relatorio {
-      display: none;
-      font-size: 12px;
-      color: #475569;
-      margin-top: 8px;
-    }
+    header { text-align: center; margin-bottom: 24px; }
+    h1 { font-size: 24px; color: #38bdf8; margin-bottom: 6px; }
+    .subtitulo { font-size: 14px; color: #94a3b8; }
+    .info-relatorio { display: none; font-size: 12px; color: #475569; margin-top: 8px; }
     .progresso-container {
       background-color: #0f172a;
       border-radius: 8px;
@@ -239,12 +220,7 @@
       background-color: #22c55e;
       transition: width 0.3s ease;
     }
-    .form-grupo {
-      display: flex;
-      gap: 10px;
-      margin-bottom: 20px;
-      flex-wrap: wrap;
-    }
+    .form-grupo { display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap; }
     input, select {
       background-color: #0f172a;
       border: 1px solid #334155;
@@ -254,13 +230,8 @@
       font-size: 14px;
       outline: none;
     }
-    input {
-      flex: 1;
-      min-width: 180px;
-    }
-    input:focus, select:focus {
-      border-color: #38bdf8;
-    }
+    input { flex: 1; min-width: 180px; }
+    input:focus, select:focus { border-color: #38bdf8; }
     button.btn-add {
       background-color: #38bdf8;
       color: #0f172a;
@@ -271,15 +242,8 @@
       cursor: pointer;
       font-size: 14px;
     }
-    button.btn-add:hover {
-      opacity: 0.9;
-    }
-    ul {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    button.btn-add:hover { opacity: 0.9; }
+    ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
     li {
       background-color: #0f172a;
       border: 1px solid #334155;
@@ -291,21 +255,9 @@
       gap: 12px;
       transition: opacity 0.2s;
     }
-    li.concluido {
-      opacity: 0.65;
-      border-color: #22c55e;
-    }
-    li.concluido .texto-item {
-      text-decoration: line-through;
-      color: #94a3b8;
-    }
-    .item-esquerda {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      cursor: pointer;
-      flex: 1;
-    }
+    li.concluido { opacity: 0.65; border-color: #22c55e; }
+    li.concluido .texto-item { text-decoration: line-through; color: #94a3b8; }
+    .item-esquerda { display: flex; align-items: center; gap: 12px; cursor: pointer; flex: 1; }
     .badge {
       font-size: 11px;
       padding: 3px 8px;
@@ -315,14 +267,8 @@
       display: inline-block;
       margin-top: 4px;
     }
-    .badge-seguranca {
-      background-color: rgba(245, 158, 11, 0.2);
-      color: #fbbf24;
-    }
-    .badge-hardware {
-      background-color: rgba(56, 189, 248, 0.2);
-      color: #38bdf8;
-    }
+    .badge-seguranca { background-color: rgba(245, 158, 11, 0.2); color: #fbbf24; }
+    .badge-hardware { background-color: rgba(56, 189, 248, 0.2); color: #38bdf8; }
     .btn-remover {
       background: transparent;
       border: none;
@@ -342,11 +288,7 @@
       border-top: 1px solid #334155;
       font-size: 13px;
     }
-    .botoes-direita {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
+    .botoes-direita { display: flex; gap: 10px; flex-wrap: wrap; }
     .btn-reset {
       background: transparent;
       border: 1px solid #475569;
@@ -356,10 +298,7 @@
       cursor: pointer;
       font-size: 13px;
     }
-    .btn-reset:hover {
-      color: #f8fafc;
-      border-color: #94a3b8;
-    }
+    .btn-reset:hover { color: #f8fafc; border-color: #94a3b8; }
     .btn-pdf {
       background-color: #22c55e;
       color: #052e16;
@@ -370,86 +309,26 @@
       font-weight: bold;
       font-size: 13px;
     }
-    .btn-pdf:hover {
-      opacity: 0.9;
-    }
-    .voltar {
-      color: #38bdf8;
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .assinatura-impressao {
-      display: none;
-    }
+    .btn-pdf:hover { opacity: 0.9; }
+    .voltar { color: #38bdf8; text-decoration: none; font-weight: 600; }
+    .assinatura-impressao { display: none; }
 
     @media print {
-      body {
-        background-color: #ffffff;
-        color: #0f172a;
-        padding: 0;
-      }
-      .app {
-        background-color: #ffffff;
-        border: none;
-        box-shadow: none;
-        max-width: 100%;
-        margin: 0;
-        padding: 10px;
-      }
-      h1 {
-        color: #0f172a;
-      }
-      .subtitulo {
-        color: #334155;
-      }
-      .info-relatorio {
-        display: block;
-      }
-      .form-grupo, .btn-remover, .acoes-rodape {
-        display: none !important;
-      }
-      .progresso-container {
-        background-color: #f8fafc;
-        border: 1px solid #cbd5e1;
-      }
-      .progresso-texto {
-        color: #0f172a;
-      }
-      .barra-fundo {
-        background-color: #e2e8f0;
-        border: 1px solid #cbd5e1;
-      }
-      li {
-        background-color: #ffffff;
-        border: 1px solid #cbd5e1;
-        opacity: 1 !important;
-        page-break-inside: avoid;
-      }
-      li.concluido .texto-item {
-        color: #334155;
-      }
-      .badge-seguranca {
-        background-color: #fef3c7;
-        color: #92400e;
-        border: 1px solid #f59e0b;
-      }
-      .badge-hardware {
-        background-color: #e0f2fe;
-        color: #075985;
-        border: 1px solid #38bdf8;
-      }
-      .assinatura-impressao {
-        display: block;
-        margin-top: 45px;
-        text-align: center;
-        font-size: 13px;
-        color: #334155;
-      }
-      .linha-assinatura {
-        width: 280px;
-        border-top: 1px solid #334155;
-        margin: 0 auto 6px;
-      }
+      body { background-color: #ffffff; color: #0f172a; padding: 0; }
+      .app { background-color: #ffffff; border: none; box-shadow: none; max-width: 100%; margin: 0; padding: 10px; }
+      h1 { color: #0f172a; }
+      .subtitulo { color: #334155; }
+      .info-relatorio { display: block; }
+      .form-grupo, .btn-remover, .acoes-rodape { display: none !important; }
+      .progresso-container { background-color: #f8fafc; border: 1px solid #cbd5e1; }
+      .progresso-texto { color: #0f172a; }
+      .barra-fundo { background-color: #e2e8f0; border: 1px solid #cbd5e1; }
+      li { background-color: #ffffff; border: 1px solid #cbd5e1; opacity: 1 !important; page-break-inside: avoid; }
+      li.concluido .texto-item { color: #334155; }
+      .badge-seguranca { background-color: #fef3c7; color: #92400e; border: 1px solid #f59e0b; }
+      .badge-hardware { background-color: #e0f2fe; color: #075985; border: 1px solid #38bdf8; }
+      .assinatura-impressao { display: block; margin-top: 45px; text-align: center; font-size: 13px; color: #334155; }
+      .linha-assinatura { width: 280px; border-top: 1px solid #334155; margin: 0 auto 6px; }
     }
   </style>
 </head>
@@ -478,7 +357,7 @@
         <option value="seguranca">Segurança</option>
         <option value="hardware">Hardware</option>
       </select>
-      <button class="btn-add" onclick="adicionarItem()">Adicionar</button>
+      <button type="button" class="btn-add" onclick="adicionarItem()">Adicionar</button>
     </div>
 
     <ul id="lista"></ul>
@@ -491,8 +370,8 @@
     <div class="acoes-rodape">
       <a href="https://github.io" class="voltar">← Voltar ao Portfólio</a>
       <div class="botoes-direita">
-        <button class="btn-reset" onclick="restaurarPadrao()">Restaurar padrão</button>
-        <button class="btn-pdf" onclick="exportarPDF()">📄 Exportar PDF</button>
+        <button type="button" class="btn-reset" onclick="restaurarPadrao()">Restaurar padrão</button>
+        <button type="button" class="btn-pdf" onclick="exportarPDF()">📄 Exportar PDF</button>
       </div>
     </div>
   </div>
@@ -528,7 +407,7 @@
               <span class="badge ${classeBadge}">${nomeBadge}</span>
             </div>
           </div>
-          <button class="btn-remover" onclick="removerItem(${index})" title="Remover">✕</button>
+          <button type="button" class="btn-remover" onclick="removerItem(${index})" title="Remover">✕</button>
         `;
         lista.appendChild(li);
       });
@@ -540,14 +419,33 @@
       const input = document.getElementById("novoItem");
       const categoria = document.getElementById("categoria").value;
       const texto = input.value.trim();
-
       if (texto === "") return;
 
-      tarefas.push({ texto, categoria, feito: false });
+      tarefas.push({ texto: texto, categoria: categoria, feito: false });
       input.value = "";
       salvarERenderizar();
     }
 
+    function alternarItem(index) {
+      tarefas[index].feito = !tarefas[index].feito;
+      salvarERenderizar();
+    }
+
+    function removerItem(index) {
+      tarefas.splice(index, 1);
+      salvarERenderizar();
+    }
+
+    function atualizarProgresso() {
+      const total = tarefas.length;
+      const concluidos = tarefas.filter(t => t.feito).length;
+      const porcentagem = total === 0 ? 0 : Math.round((concluidos / total) * 100);
+
+      document.getElementById("contador").innerText = `${concluidos}/${total} (${porcentagem}%)`;
+      document.getElementById("barra").style.width = `${porcentagem}%`;
+    }
+
+    function restaurarPadrao() {
 
 
     <footer>
