@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Angel Borba | Desenvolvedora Web</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+      padding: 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background-color: #1e293b;
+      border-radius: 16px;
+      padding: 40px 30px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+      border: 1px solid #334155;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+    h1 {
+      font-size: 32px;
+      color: #38bdf8;
+      margin-bottom: 8px;
+    }
+    .subtitulo {
+      font-size: 18px;
+      color: #94a3b8;
+      font-weight: 500;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    h2 {
+      font-size: 20px;
+      color: #f1f5f9;
+      border-bottom: 2px solid #38bdf8;
+      display: inline-block;
+      padding-bottom: 4px;
+      margin-bottom: 15px;
+    }
+    p {
+      color: #cbd5e1;
+      font-size: 16px;
+    }
+    .habilidades {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .tag {
+      background-color: #0f172a;
+      color: #38bdf8;
+      border: 1px solid #38bdf8;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    .projetos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background-color: #0f172a;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #334155;
+    }
+    .card h3 {
+      color: #38bdf8;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+    .botoes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+      margin-top: 35px;
+    }
+    .btn {
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 15px;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.9;
+    }
+    .btn-github {
+      background-color: #38bdf8;
+      color: #0f172a;
+    }
+    .btn-email {
+      background-color: transparent;
+      color: #38bdf8;
+      border: 1px solid #38bdf8;
+    }
+    footer {
+      text-align: center;
+      margin-top: 35px;
+      font-size: 13px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Angel Borba</h1>
+      <div class="subtitulo">Estudante de Desenvolvimento Web | Front-end & Full Stack</div>
+    </header>
+
+    <section>
+      <h2>Sobre mim</h2>
+      <p>
+        Olá! Sou estudante de programação de São Leopoldo (RS), dedicada a construir interfaces modernas, funcionais e responsivas. Estou em busca da minha primeira oportunidade na área de tecnologia para aplicar meus conhecimentos e evoluir continuamente em equipe.
+      </p>
+    </section>
+
+    <section>
+      <h2>Tecnologias em estudo</h2>
+      <div class="habilidades">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">Git & GitHub</span>
+        <span class="tag">Lógica de Programação</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projetos Práticos</h2>
+      <div class="projetos-grid">
+        <div class="card">
+          <h3>Cartão Interativo de Natal</h3>
+          <p>Página animada com CSS e JavaScript puro, contendo efeitos visuais de neve e sintetizador de áudio nativo no navegador.</p>
+        </div>
+        <div class="card">
+          <h3>Portfólio Pessoal</h3>
+          <p>Página responsiva desenvolvida para apresentar minha trajetória, habilidades técnicas e canais de contato profissional.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="botoes">
+      <a href="https://github.com" target="_blank" class="btn btn-github">Meu GitHub</a>
+      <a href="mailto:ads.angel.1984@gmail.com" class="btn btn-email">Entrar em Contato</a>
+    </div>
+
+    <footer>
+      Desenvolvido por Angel Borba • 2026
+    </footer>
+  </div>
+
+</body>
+</html>
