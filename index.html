@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Angel Borba — Graduando em ADS e desenvolvedor focado em aplicações web práticas, seguras e interativas.">
   <title>Angel Borba | Portfólio</title>
   <style>
     :root {
@@ -14,7 +15,7 @@
       --cyan: #38bdf8;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
     body { background: var(--bg-page); color: var(--text-light); line-height: 1.6; padding: 36px 18px; }
     .wrap { max-width: 940px; margin: 0 auto; }
 
@@ -53,7 +54,6 @@
     }
     .action-btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
 
-    /* Cores individuais dos botões */
     .btn-gh { background: #38bdf8; color: #0f172a; }
     .btn-in { background: #0a66c2; color: #ffffff; }
     .btn-wa { background: #10b981; color: #0f172a; }
@@ -67,8 +67,14 @@
       display: inline-block;
     }
 
-    .stack { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 42px; }
-    .stack span {
+    .stack {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 42px;
+    }
+    .stack li {
       background: var(--bg-box);
       border: 1px solid #334155;
       padding: 9px 16px;
@@ -92,12 +98,15 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      transition: border-color 0.2s;
     }
+    .card:hover { border-color: var(--cyan); }
 
     .card h3 { color: var(--cyan); margin-bottom: 10px; }
     .card p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px; }
     .links { display: flex; gap: 18px; }
     .links a { color: var(--cyan); text-decoration: none; font-weight: 700; font-size: 0.9rem; }
+    .links a:hover { text-decoration: underline; }
     .links a.repo { color: var(--text-muted); font-weight: 600; }
 
     footer {
@@ -122,54 +131,57 @@
         Profissional com experiência técnica em prevenção e análise de processos, em transição para Desenvolvimento de Software. Foco em aplicações web práticas, seguras e interativas.
       </p>
       <div class="actions">
+        <!-- Substitua pelos seus links reais -->
         <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="action-btn btn-gh">GitHub</a>
         <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="action-btn btn-in">LinkedIn</a>
-        <a href="https://whatsapp.com." target="_blank" rel="noopener noreferrer" class="action-btn btn-wa">WhatsApp</a>
+        <a href="https://wa.me" target="_blank" rel="noopener noreferrer" class="action-btn btn-wa">WhatsApp</a>
         <a href="mailto:ads.angel.1984@gmail.com" class="action-btn btn-mail">E-mail</a>
       </div>
     </header>
 
-    <section>
-      <h2>Tecnologias & Ferramentas</h2>
-      <div class="stack">
-        <span>HTML5</span>
-        <span>CSS3</span>
-        <span>JavaScript (ES6+)</span>
-        <span>Python</span>
-        <span>Git & GitHub</span>
-        <span>Web Crypto API</span>
-      </div>
-    </section>
+    <main>
+      <section>
+        <h2>Tecnologias & Ferramentas</h2>
+        <ul class="stack">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript (ES6+)</li>
+          <li>Python</li>
+          <li>Git & GitHub</li>
+          <li>Web Crypto API</li>
+        </ul>
+      </section>
 
-    <section>
-      <h2>Projetos Práticos</h2>
-      <div class="cards">
-        <article class="card">
-          <div>
-            <h3>Checklist Técnico de TI</h3>
-            <p>Lista de verificação interativa para manutenção preventiva de hardware e redes, com barra de progresso, salvamento no navegador e exportação em PDF.</p>
-          </div>
-          <div class="links">
-            <a href="https://github.io" target="_blank" rel="noopener noreferrer">Testar Projeto →</a>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="repo">Código-fonte</a>
-          </div>
-        </article>
+      <section>
+        <h2>Projetos Práticos</h2>
+        <div class="cards">
+          <article class="card">
+            <div>
+              <h3>Checklist Técnico de TI</h3>
+              <p>Lista de verificação interativa para manutenção preventiva de hardware e redes, com barra de progresso, salvamento no navegador e exportação em PDF.</p>
+            </div>
+            <div class="links">
+              <a href="https://github.io" target="_blank" rel="noopener noreferrer">Testar Projeto →</a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="repo">Código-fonte</a>
+            </div>
+          </article>
 
-        <article class="card">
-          <div>
-            <h3>Analisador & Gerador de Senhas</h3>
-            <p>Ferramenta de segurança desenvolvida em JavaScript puro com Web Crypto API para geração criptográfica e cálculo de entropia em tempo real.</p>
-          </div>
-          <div class="links">
-            <a href="https://github.io" target="_blank" rel="noopener noreferrer">Testar Projeto →</a>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="repo">Código-fonte</a>
-          </div>
-        </article>
-      </div>
-    </section>
+          <article class="card">
+            <div>
+              <h3>Analisador & Gerador de Senhas</h3>
+              <p>Ferramenta de segurança desenvolvida em JavaScript puro com Web Crypto API para geração criptográfica e cálculo de entropia em tempo real.</p>
+            </div>
+            <div class="links">
+              <a href="https://github.io" target="_blank" rel="noopener noreferrer">Testar Projeto →</a>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="repo">Código-fonte</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
 
     <footer>
-      <p>Desenvolvido por Angel Borba • São Leopoldo, RS</p>
+      <p>© 2026 • Desenvolvido por Angel Borba • São Leopoldo, RS</p>
     </footer>
   </div>
 </body>
