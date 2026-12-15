@@ -16,6 +16,7 @@
       --accent-blue: #38bdf8;
       --accent-blue-hover: #0ea5e9;
       --accent-green: #10b981;
+      --accent-green-hover: #059669;
     }
 
     * {
@@ -77,7 +78,7 @@
     .hero-buttons {
       display: flex;
       justify-content: center;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
@@ -85,7 +86,7 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 12px 24px;
+      padding: 12px 22px;
       border-radius: 10px;
       font-weight: 700;
       font-size: 0.95rem;
@@ -93,23 +94,33 @@
       transition: all 0.2s ease;
     }
 
-    .btn-github {
+    .btn-primary {
       background-color: var(--accent-blue);
       color: #0f172a;
     }
 
-    .btn-github:hover {
+    .btn-primary:hover {
       background-color: var(--accent-blue-hover);
       transform: translateY(-2px);
     }
 
-    .btn-email {
+    .btn-whatsapp {
+      background-color: var(--accent-green);
+      color: #0f172a;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: var(--accent-green-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
       background-color: transparent;
       color: var(--text-primary);
       border: 1px solid #334155;
     }
 
-    .btn-email:hover {
+    .btn-secondary:hover {
       border-color: var(--accent-blue);
       color: var(--accent-blue);
       transform: translateY(-2px);
@@ -224,6 +235,10 @@
       header {
         padding: 32px 16px;
       }
+      .btn {
+        width: 100%;
+        justify-content: center;
+      }
     }
   </style>
 </head>
@@ -237,8 +252,10 @@
         Profissional com sólida experiência técnica em prevenção e análise de processos, em transição de carreira para o Desenvolvimento de Software. Focado na criação de aplicações web práticas, seguras e interativas.
       </p>
       <div class="hero-buttons">
-        <a href="https://github.com/angel-borba" target="_blank" rel="noopener noreferrer" class="btn btn-github">Meu GitHub</a>
-        <a href="mailto:ads.angel.1984@gmail.com" class="btn btn-email">Entrar em Contato</a>
+        <a href="https://github.com/angel-borba" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+        <a href="https://www.linkedin.com/in/angel-borba-ads" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+        <a href="https://wa.me." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">WhatsApp</a>
+        <a href="mailto:ads.angel.1984@gmail.com" class="btn btn-secondary">E-mail</a>
       </div>
     </header>
 
