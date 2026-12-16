@@ -273,8 +273,53 @@
         </div>
       </section>
 
-      <section>
+           <section>
         <h2>Formação & Certificações</h2>
         <div class="cards">
           <article class="card">
             <div>
+              <span class="badge">2025 – 2027 • Em andamento</span>
+              <h3>Análise e Desenvolvimento de Sistemas</h3>
+              <p>UniFatecie — Lógica de programação, engenharia de software, banco de dados e desenvolvimento web.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="badge">Formação Técnica & Experiência</span>
+              <h3>Técnico em Segurança do Trabalho</h3>
+              <p>Análise de riscos, auditoria de processos, conformidade legal e prevenção aplicada à tecnologia.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="badge">2010 • EPI Escola Técnica</span>
+              <h3>Manutenção de Computadores</h3>
+              <p>Montagem, diagnóstico de hardware, sistemas operacionais, redes locais e manutenção preventiva.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Desenvolvido por Angel Borba • São Leopoldo, RS - 2026</p>
+    </footer>
+  </div>
+
+  <script>
+    function copiarEmail() {
+      const btn = document.getElementById("btnCopiarEmail");
+      navigator.clipboard.writeText("ads.angel.1984@gmail.com").then(() => {
+        btn.textContent = "✓ E-mail Copiado!";
+        btn.style.backgroundColor = "#22c55e";
+        setTimeout(() => {
+          btn.textContent = "Copiar E-mail";
+          btn.style.backgroundColor = "#a855f7";
+        }, 2500);
+      });
+    }
+  </script>
+</body>
+</html>
