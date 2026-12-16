@@ -3,45 +3,162 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<header style="max-width: 1000px; margin: 30px auto; background-color: #111827; border: 1px solid #1f2937; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.4);">
-  
-  <!-- FOTO DE CAPA -->
-  <div style="width: 100%; height: 220px; overflow: hidden;">
-    <img src="capa.png" alt="Capa Full Stack Software Developer" style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
-  </div>
+  <meta name="description" content="Portfólio de Angel Borba — Graduando em ADS e desenvolvedor focado em aplicações web práticas, seguras e interativas.">
+  <title>Angel Borba | Portfólio</title>
+  <style>
+    :root {
+      --bg-page: #0b1120;
+      --bg-box: #111827;
+      --border: #1e293b;
+      --text-light: #f8fafc;
+      --text-muted: #94a3b8;
+      --cyan: #38bdf8;
+    }
 
-  <!-- ÁREA DE PERFIL (SOBREPOSTA À CAPA) -->
-  <div style="padding: 0 32px 32px 32px; text-align: left;">
-    
-    <!-- FOTO REDONDA -->
-    <div style="margin-top: -75px; margin-bottom: 16px; position: relative; z-index: 2;">
-      <img src="perfil.png" alt="Foto de Angel Borba" style="width: 145px; height: 145px; border-radius: 50%; object-fit: cover; object-position: top center; border: 5px solid #111827; background-color: #1e293b;">
-    </div>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg-page); color: var(--text-light); line-height: 1.6; padding: 36px 18px; }
+    .wrap { max-width: 940px; margin: 0 auto; }
 
-    <!-- TAG, NOME E RESUMO -->
-    <span style="display: inline-block; background-color: rgba(56, 189, 248, 0.12); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3); padding: 5px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; margin-bottom: 12px;">
-      Graduando em ADS • Segurança do Trabalho → Tecnologia
-    </span>
+    .hero {
+      text-align: center;
+      padding: 44px 22px;
+      background: var(--bg-box);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 36px;
+    }
 
-    <h1 style="font-size: 2.3rem; color: #f8fafc; margin: 0 0 10px 0;">Angel Borba</h1>
+    .tag {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--cyan);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 5px 14px;
+      border-radius: 99px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
 
-    <p style="color: #94a3b8; font-size: 1.05rem; line-height: 1.6; max-width: 760px; margin: 0 0 22px 0;">
-      Profissional com experiência técnica em prevenção e análise de processos, em transição para Desenvolvimento de Software. Foco em aplicações web práticas, seguras e interativas.
-    </p>
+    .hero h1 { font-size: 2.4rem; margin-bottom: 12px; }
+    .hero p { color: var(--text-muted); max-width: 660px; margin: 0 auto 26px; }
 
-    <!-- BOTÕES DE AÇÃO -->
-    <div style="display: flex; flex-wrap: wrap; gap: 12px;">
-      <a href="https://github.com" target="_blank" rel="noopener noreferrer" style="background-color: #38bdf8; color: #0f172a; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; text-decoration: none;">GitHub</a>
-      <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" style="background-color: #0284c7; color: #ffffff; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; text-decoration: none;">LinkedIn</a>
-      <a href="https://wa.me" target="_blank" rel="noopener noreferrer" style="background-color: #10b981; color: #0f172a; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; text-decoration: none;">WhatsApp</a>
-      <a href="mailto:ads.angel.1984@gmail.com" style="background-color: #f59e0b; color: #0f172a; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; text-decoration: none;">E-mail</a>
-      <button type="button" id="btnCopiarEmail" onclick="copiarEmail()" style="background-color: #a855f7; color: #0f172a; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; border: none; cursor: pointer; font-family: inherit;">Copiar E-mail</button>
-      <a href="Curriculo_Angel_Borba.pdf" download="Curriculo_Angel_Borba.pdf" style="background-color: #94a3b8; color: #0f172a; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; text-decoration: none;">Currículo (PDF)</a>
-    </div>
+    .actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .action-btn {
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: transform 0.2s, filter 0.2s;
+    }
+    .action-btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
 
-  </div>
-</header>
+    .btn-gh { background: #38bdf8; color: #0f172a; }
+    .btn-in { background: #0a66c2; color: #ffffff; }
+    .btn-wa { background: #10b981; color: #0f172a; }
+    .btn-mail { background: #f59e0b; color: #0f172a; }
 
+    h2 {
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--cyan);
+      display: inline-block;
+    }
+
+    .stack {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 42px;
+    }
+    .stack li {
+      background: var(--bg-box);
+      border: 1px solid #334155;
+      padding: 9px 16px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .stack li:hover {
+      border-color: var(--cyan);
+      color: var(--cyan);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 22px;
+      margin-bottom: 42px;
+    }
+
+    .card {
+      background: var(--bg-box);
+      border: 1px solid #334155;
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s;
+    }
+    .card:hover { border-color: var(--cyan); }
+
+    .card h3 { color: var(--cyan); margin-bottom: 10px; }
+    .card p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px; }
+    .links { display: flex; gap: 18px; }
+    .links a { color: var(--cyan); text-decoration: none; font-weight: 700; font-size: 0.9rem; }
+    .links a:hover { text-decoration: underline; }
+    .links a:focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; border-radius: 4px; }
+    .links a.repo { color: var(--text-muted); font-weight: 600; }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--cyan);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      .action-btn { width: 100%; text-align: center; }
+    }
+  </style>
+  <script data-goatcounter="https://angelborba.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <span class="tag">Graduando em ADS • Segurança do Trabalho → Tecnologia</span>
+      <h1>Angel Borba</h1>
+      <p>
+        Profissional com experiência técnica em prevenção e análise de processos, em transição para Desenvolvimento de Software. Foco em aplicações web práticas, seguras e interativas.
+      </p>
+      <div class="actions">
+        <a href="https://github.com/angel-borba" target="_blank" rel="noopener noreferrer" class="action-btn btn-gh">GitHub</a>
+        <a href="https://www.linkedin.com/in/angel-borba-ads" target="_blank" rel="noopener noreferrer" class="action-btn btn-in">LinkedIn</a>
+        <a href="https://wa.me/5551981365260" target="_blank" rel="noopener noreferrer" class="action-btn btn-wa">WhatsApp</a>
+        <a href="mailto:ads.angel.1984@gmail.com" class="action-btn btn-mail">E-mail</a>
+        <button type="button" id="btnCopiarEmail" onclick="copiarEmail()" style="background-color: #a855f7; color: #0f172a; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; border: none; cursor: pointer; font-family: inherit;">Copiar E-mail</button>
+        <a href="Curriculo_Angel_Borba.pdf" download="Curriculo_Angel_Borba.pdf" style="background-color: #94a3b8; color: #0f172a; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; text-decoration: none; display: inline-block;">Currículo (PDF)</a>
+
+      </div>
+    </header>
 
     <main>
       <section>
@@ -136,44 +253,5 @@
       <p>Desenvolvido por Angel Borba • São Leopoldo, RS - 2026</p>
     </footer>
   </div>
-  <script>
-  function copiarEmail() {
-    const email = "ads.angel.1984@gmail.com";
-    const btn = document.getElementById("btnCopiarEmail");
-
-    // Método 1: API moderna do navegador
-    if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(email)
-        .then(() => avisarCopiado(btn))
-        .catch(() => copiarPlanoB(email, btn));
-    } else {
-      // Método 2: Plano B para qualquer navegador
-      copiarPlanoB(email, btn);
-    }
-  }
-
-  function copiarPlanoB(texto, btn) {
-    const areaTemp = document.createElement("textarea");
-    areaTemp.value = texto;
-    areaTemp.style.position = "fixed";
-    areaTemp.style.left = "-9999px";
-    document.body.appendChild(areaTemp);
-    areaTemp.select();
-    document.execCommand("copy");
-    document.body.removeChild(areaTemp);
-    avisarCopiado(btn);
-  }
-
-  function avisarCopiado(btn) {
-    const textoOriginal = btn.textContent;
-    btn.textContent = "✓ E-mail Copiado!";
-    btn.style.backgroundColor = "#22c55e";
-    setTimeout(() => {
-      btn.textContent = textoOriginal;
-      btn.style.backgroundColor = "#a855f7";
-    }, 2500);
-  }
-</script>
-
 </body>
 </html>
