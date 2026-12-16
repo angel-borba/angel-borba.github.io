@@ -253,5 +253,44 @@
       <p>Desenvolvido por Angel Borba • São Leopoldo, RS - 2026</p>
     </footer>
   </div>
+  <script>
+  function copiarEmail() {
+    const email = "ads.angel.1984@gmail.com";
+    const btn = document.getElementById("btnCopiarEmail");
+
+    // Método 1: API moderna do navegador
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(email)
+        .then(() => avisarCopiado(btn))
+        .catch(() => copiarPlanoB(email, btn));
+    } else {
+      // Método 2: Plano B para qualquer navegador
+      copiarPlanoB(email, btn);
+    }
+  }
+
+  function copiarPlanoB(texto, btn) {
+    const areaTemp = document.createElement("textarea");
+    areaTemp.value = texto;
+    areaTemp.style.position = "fixed";
+    areaTemp.style.left = "-9999px";
+    document.body.appendChild(areaTemp);
+    areaTemp.select();
+    document.execCommand("copy");
+    document.body.removeChild(areaTemp);
+    avisarCopiado(btn);
+  }
+
+  function avisarCopiado(btn) {
+    const textoOriginal = btn.textContent;
+    btn.textContent = "✓ E-mail Copiado!";
+    btn.style.backgroundColor = "#22c55e";
+    setTimeout(() => {
+      btn.textContent = textoOriginal;
+      btn.style.backgroundColor = "#a855f7";
+    }, 2500);
+  }
+</script>
+
 </body>
 </html>
