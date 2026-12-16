@@ -19,13 +19,49 @@
     body { background: var(--bg-page); color: var(--text-light); line-height: 1.6; padding: 36px 18px; }
     .wrap { max-width: 940px; margin: 0 auto; }
 
+    /* CABEÇALHO ESTILO LINKEDIN COM CAPA E FOTO */
     .hero {
-      text-align: center;
-      padding: 44px 22px;
       background: var(--bg-box);
       border: 1px solid var(--border);
       border-radius: 16px;
       margin-bottom: 36px;
+      overflow: hidden;
+    }
+
+    .cover-box {
+      width: 100%;
+      height: 210px;
+      overflow: hidden;
+      background: #1e293b;
+    }
+
+    .cover-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero-content {
+      padding: 0 32px 36px 32px;
+      text-align: left;
+    }
+
+    .avatar-box {
+      margin-top: -75px;
+      margin-bottom: 16px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .avatar-box img {
+      width: 145px;
+      height: 145px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 5px solid var(--bg-box);
+      background: #1e293b;
     }
 
     .tag {
@@ -41,16 +77,19 @@
     }
 
     .hero h1 { font-size: 2.4rem; margin-bottom: 12px; }
-    .hero p { color: var(--text-muted); max-width: 660px; margin: 0 auto 26px; }
+    .hero p { color: var(--text-muted); max-width: 720px; margin-bottom: 26px; }
 
-    .actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .actions { display: flex; justify-content: flex-start; gap: 12px; flex-wrap: wrap; }
     .action-btn {
       padding: 12px 22px;
       border-radius: 10px;
       font-weight: 700;
       font-size: 0.95rem;
       text-decoration: none;
-      transition: transform 0.2s, filter 0.2s;
+      border: none;
+      cursor: pointer;
+      font-family: inherit;
+      transition: transform 0.2s, filter 0.2s, background-color 0.2s;
     }
     .action-btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
 
@@ -58,6 +97,8 @@
     .btn-in { background: #0a66c2; color: #ffffff; }
     .btn-wa { background: #10b981; color: #0f172a; }
     .btn-mail { background: #f59e0b; color: #0f172a; }
+    .btn-copy { background: #a855f7; color: #0f172a; }
+    .btn-cv { background: #94a3b8; color: #0f172a; }
 
     h2 {
       font-size: 1.4rem;
@@ -135,28 +176,37 @@
     }
 
     @media (max-width: 600px) {
+      .hero-content { padding: 0 20px 28px 20px; text-align: center; }
+      .avatar-box { display: flex; justify-content: center; }
       .action-btn { width: 100%; text-align: center; }
     }
   </style>
   <script data-goatcounter="https://angelborba.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+        async src="https://zgo.at"></script>
 </head>
 <body>
   <div class="wrap">
     <header class="hero">
-      <span class="tag">Graduando em ADS • Segurança do Trabalho → Tecnologia</span>
-      <h1>Angel Borba</h1>
-      <p>
-        Profissional com experiência técnica em prevenção e análise de processos, em transição para Desenvolvimento de Software. Foco em aplicações web práticas, seguras e interativas.
-      </p>
-      <div class="actions">
-        <a href="https://github.com/angel-borba" target="_blank" rel="noopener noreferrer" class="action-btn btn-gh">GitHub</a>
-        <a href="https://www.linkedin.com/in/angel-borba-ads" target="_blank" rel="noopener noreferrer" class="action-btn btn-in">LinkedIn</a>
-        <a href="https://wa.me/5551981365260" target="_blank" rel="noopener noreferrer" class="action-btn btn-wa">WhatsApp</a>
-        <a href="mailto:ads.angel.1984@gmail.com" class="action-btn btn-mail">E-mail</a>
-        <button type="button" id="btnCopiarEmail" onclick="copiarEmail()" style="background-color: #a855f7; color: #0f172a; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; border: none; cursor: pointer; font-family: inherit;">Copiar E-mail</button>
-        <a href="Curriculo_Angel_Borba.pdf" download="Curriculo_Angel_Borba.pdf" style="background-color: #94a3b8; color: #0f172a; padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 0.95rem; text-decoration: none; display: inline-block;">Currículo (PDF)</a>
-
+      <div class="cover-box">
+        <img src="capa.jpg" alt="Capa Full Stack Software Developer">
+      </div>
+      <div class="hero-content">
+        <div class="avatar-box">
+          <img src="perfil.jpg" alt="Foto de Angel Borba">
+        </div>
+        <span class="tag">Graduando em ADS • Segurança do Trabalho → Tecnologia</span>
+        <h1>Angel Borba</h1>
+        <p>
+          Profissional com experiência técnica em prevenção e análise de processos, em transição para Desenvolvimento de Software. Foco em aplicações web práticas, seguras e interativas.
+        </p>
+        <div class="actions">
+          <a href="https://github.com/angel-borba" target="_blank" rel="noopener noreferrer" class="action-btn btn-gh">GitHub</a>
+          <a href="https://www.linkedin.com/in/angel-borba-ads" target="_blank" rel="noopener noreferrer" class="action-btn btn-in">LinkedIn</a>
+          <a href="https://wa.me/5551981365260" target="_blank" rel="noopener noreferrer" class="action-btn btn-wa">WhatsApp</a>
+          <a href="mailto:ads.angel.1984@gmail.com" class="action-btn btn-mail">E-mail</a>
+          <button type="button" id="btnCopiarEmail" onclick="copiarEmail()" class="action-btn btn-copy">Copiar E-mail</button>
+          <a href="Curriculo_Angel_Borba.pdf" download="Curriculo_Angel_Borba.pdf" class="action-btn btn-cv">Currículo (PDF)</a>
+        </div>
       </div>
     </header>
 
@@ -175,7 +225,7 @@
 
       <section>
         <h2>Projetos Práticos</h2>
-       <div class="cards">
+        <div class="cards">
           <article class="card">
             <div>
               <h3>Relatório de Visita Técnica - SST</h3>
@@ -186,6 +236,7 @@
               <a href="https://github.com/angel-borba/visita-tecnica-sst" target="_blank" rel="noopener noreferrer" class="repo">Código-fonte</a>
             </div>
           </article>
+
           <article class="card">
             <div>
               <h3>Checklist Técnico de TI</h3>
@@ -196,6 +247,7 @@
               <a href="https://github.com/angel-borba/checklist-tecnico" target="_blank" rel="noopener noreferrer" class="repo">Código-fonte</a>
             </div>
           </article>
+
           <article class="card">
             <div>
               <h3>Sistema SST • Inventário de Riscos (PGR)</h3>
@@ -219,39 +271,9 @@
           </article>
         </div>
       </section>
-    </main>
-    <section>
+
+      <section>
         <h2>Formação & Certificações</h2>
         <div class="cards">
           <article class="card">
             <div>
-              <span class="badge">2025 – 2027 • Em andamento</span>
-              <h3>Tecnologia em Análise e Desenvolvimento de Sistemas</h3>
-              <p>Centro Universitário UniFatecie — Foco em lógica de programação, engenharia de software, bancos de dados e desenvolvimento web.</p>
-            </div>
-          </article>
-
-            <article class="card">
-            <div>
-              <span class="badge">Formação Técnica & Experiência</span>
-              <h3>Técnico em Segurança do Trabalho</h3>
-              <p>Base sólida em análise de riscos, auditoria de processos, conformidade normativa e prevenção aplicada à tecnologia e segurança da informação.</p>
-            </div>
-          </article>
-        </div>
-                <article class="card">
-            <div>
-              <span class="badge">2010 • EPI Escola Técnica</span>
-              <h3>Manutenção e Configuração de Computadores</h3>
-              <p>Montagem, diagnóstico de hardware, instalação e otimização de sistemas operacionais, redes locais e manutenção preventiva.</p>
-            </div>
-          </article>
-
-      </section>
-
-    <footer>
-      <p>Desenvolvido por Angel Borba • São Leopoldo, RS - 2026</p>
-    </footer>
-  </div>
-</body>
-</html>
