@@ -169,26 +169,21 @@
 
   
     /* Ajusta a foto de capa para caber perfeitamente no celular */
-.cover,
-.capa,
-header img,
-.hero-banner {
-  width: 100% !important;
-  max-width: 100% !important;
-  height: auto !important;
-  background-size: contain !important;
-  background-repeat: no-repeat !important;
-  background-position: center !important;
-}
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
 
-@media (max-width: 600px) {
-  .cover,
-  .capa,
-  .hero-banner {
-    height: 150px !important; /* Ajuste a altura se preferir maior ou menor */
-    background-size: cover !important;
-  }
-}
+    @media (max-width: 600px) {
+      .cover-box { height: 140px; }
+      .hero-content { padding: 0 20px 28px 20px; text-align: center; }
+      .avatar-box { display: flex; justify-content: center; margin-top: -65px; }
+      .avatar-box img { width: 120px; height: 120px; }
+      .action-btn { width: 100%; text-align: center; }
+    }
 
   </style>
   <script data-goatcounter="https://angelborba.goatcounter.com/count"
