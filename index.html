@@ -177,13 +177,15 @@
       border-top: 1px solid var(--border);
     }
 
-    @media (max-width: 600px) {
-      .cover-box { height: 140px; }
+      @media (max-width: 600px) {
+      .cover-box { height: auto; }
+      .cover-box img { height: auto; object-fit: contain; }
       .hero-content { padding: 0 20px 28px 20px; text-align: center; }
-      .avatar-box { display: flex; justify-content: center; margin-top: -65px; }
-      .avatar-box img { width: 120px; height: 120px; }
+      .avatar-box { display: flex; justify-content: center; margin-top: -55px; }
+      .avatar-box img { width: 110px; height: 110px; }
       .action-btn { width: 100%; text-align: center; }
     }
+
 
   </style>
   <script data-goatcounter="https://angelborba.goatcounter.com/count"
