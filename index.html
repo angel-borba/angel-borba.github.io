@@ -180,6 +180,28 @@
       .avatar-box { display: flex; justify-content: center; }
       .action-btn { width: 100%; text-align: center; }
     }
+    /* Ajusta a foto de capa para caber perfeitamente no celular */
+.cover,
+.capa,
+header img,
+.hero-banner {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+}
+
+@media (max-width: 600px) {
+  .cover,
+  .capa,
+  .hero-banner {
+    height: 150px !important; /* Ajuste a altura se preferir maior ou menor */
+    background-size: cover !important;
+  }
+}
+
   </style>
   <script data-goatcounter="https://angelborba.goatcounter.com/count"
         async src="https://zgo.at"></script>
