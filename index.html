@@ -5,290 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Portfólio de Angel Borba — Graduando em ADS e desenvolvedor focado em aplicações web práticas, seguras e interativas.">
   <title>Angel Borba | Portfólio</title>
-  <style>
-    :root {
-      --bg-page: #0b1120;
-      --bg-box: #111827;
-      --border: #1e293b;
-      --text-light: #f8fafc;
-      --text-muted: #94a3b8;
-      --cyan: #38bdf8;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: system-ui, -apple-system, sans-serif;
-    }
-
-    body {
-      background-color: var(--bg-page);
-      color: var(--text-light);
-      line-height: 1.6;
-      padding: 28px 18px;
-    }
-
-    .wrap {
-      max-width: 1140px;
-      margin: 0 auto;
-    }
-
-    /* BARRA SUPERIOR COM BOTÕES LADO A LADO NA LARGURA DA CAPA */
-    .top-bar {
-      width: 100%;
-      background-color: var(--bg-box);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 12px 16px;
-      margin-bottom: 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .action-btn {
-      flex: 1;
-      min-width: 130px;
-      text-align: center;
-      padding: 9px 14px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 0.88rem;
-      text-decoration: none;
-      border: none;
-      cursor: pointer;
-      font-family: inherit;
-      white-space: nowrap;
-      transition: transform 0.2s, filter 0.2s, background-color 0.2s;
-    }
-
-    .action-btn:hover {
-      transform: translateY(-2px);
-      filter: brightness(1.1);
-    }
-
-    .btn-gh { background-color: #38bdf8; color: #0f172a; }
-    .btn-in { background-color: #0a66c2; color: #ffffff; }
-    .btn-wa { background-color: #10b981; color: #0f172a; }
-    .btn-mail { background-color: #f59e0b; color: #0f172a; }
-    .btn-copy { background-color: #a855f7; color: #0f172a; }
-    .btn-cv { background-color: #94a3b8; color: #0f172a; }
-
-    /* CABEÇALHO ESTILO LINKEDIN COM CAPA E FOTO */
-    .hero {
-      background-color: var(--bg-box);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      margin-bottom: 36px;
-      overflow: hidden;
-    }
-
-    .cover-box {
-      width: 100%;
-      height: 250px;
-      overflow: hidden;
-      background-color: #1e293b;
-    }
-
-    .cover-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center;
-    }
-
-    .hero-content {
-      padding: 0 32px 36px 32px;
-      text-align: left;
-    }
-
-    .avatar-box {
-      margin-top: -75px;
-      margin-bottom: 16px;
-      position: relative;
-      z-index: 2;
-    }
-
-    .avatar-box img {
-      width: 145px;
-      height: 145px;
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: top center;
-      border: 5px solid var(--bg-box);
-      background-color: #1e293b;
-    }
-
-    .tag {
-      display: inline-block;
-      background-color: rgba(56, 189, 248, 0.12);
-      color: var(--cyan);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      padding: 5px 14px;
-      border-radius: 99px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 14px;
-    }
-
-    .hero h1 {
-      font-size: 2.4rem;
-      margin-bottom: 12px;
-    }
-
-    .hero p {
-      color: var(--text-muted);
-      max-width: 780px;
-    }
-
-    h2 {
-      font-size: 1.4rem;
-      margin-bottom: 20px;
-      padding-bottom: 8px;
-      border-bottom: 2px solid var(--cyan);
-      display: inline-block;
-    }
-
-    .stack {
-      list-style: none;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 42px;
-    }
-
-    .stack li {
-      background-color: var(--bg-box);
-      border: 1px solid #334155;
-      padding: 9px 16px;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      transition: border-color 0.2s, color 0.2s;
-    }
-
-    .stack li:hover {
-      border-color: var(--cyan);
-      color: var(--cyan);
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 22px;
-      margin-bottom: 42px;
-    }
-
-    .card {
-      background-color: var(--bg-box);
-      border: 1px solid #334155;
-      border-radius: 14px;
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: border-color 0.2s;
-    }
-
-    .card:hover {
-      border-color: var(--cyan);
-    }
-
-    .card h3 {
-      color: var(--cyan);
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-      margin-bottom: 20px;
-    }
-
-    .links {
-      display: flex;
-      gap: 18px;
-    }
-
-    .links a {
-      color: var(--cyan);
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 0.9rem;
-    }
-
-    .links a:hover {
-      text-decoration: underline;
-    }
-
-    .links a:focus-visible {
-      outline: 2px solid var(--cyan);
-      outline-offset: 4px;
-      border-radius: 4px;
-    }
-
-    .links a.repo {
-      color: var(--text-muted);
-      font-weight: 600;
-    }
-
-    .badge {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 700;
-      color: var(--cyan);
-      background-color: rgba(56, 189, 248, 0.1);
-      border: 1px solid rgba(56, 189, 248, 0.25);
-      padding: 3px 10px;
-      border-radius: 6px;
-      margin-bottom: 10px;
-    }
-
-    footer {
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.85rem;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-    }
-
-    /* AJUSTES PARA CELULAR */
-    @media (max-width: 600px) {
-      .top-bar {
-        padding: 10px;
-        gap: 8px;
-      }
-      .action-btn {
-        flex: 1 1 calc(50% - 8px);
-        min-width: 0;
-        font-size: 0.82rem;
-        padding: 8px 10px;
-      }
-      .cover-box {
-        height: auto;
-      }
-      .cover-box img {
-        height: auto;
-        object-fit: contain;
-      }
-      .hero-content {
-        padding: 0 20px 28px 20px;
-        text-align: center;
-      }
-      .avatar-box {
-        display: flex;
-        justify-content: center;
-        margin-top: -55px;
-      }
-      .avatar-box img {
-        width: 110px;
-        height: 110px;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
   <script data-goatcounter="https://angelborba.goatcounter.com/count" async src="https://zgo.at"></script>
 </head>
 <body>
@@ -298,7 +15,7 @@
       <a href="https://linkedin.com/in/angel-borba-ads/" target="_blank" rel="noopener noreferrer" class="action-btn btn-in">LinkedIn</a>
       <a href="https://wa.me/5551981365260" target="_blank" rel="noopener noreferrer" class="action-btn btn-wa">WhatsApp</a>
       <a href="mailto:ads.angel.1984@gmail.com" class="action-btn btn-mail">E-mail</a>
-      <button type="button" id="btnCopiarEmail" onclick="copiarEmail()" class="action-btn btn-copy">Copiar E-mail</button>
+      <button type="button" id="btnCopiarEmail" class="action-btn btn-copy">Copiar E-mail</button>
       <a href="Curriculo_Angel_Borba.pdf" download="Curriculo_Angel_Borba.pdf" class="action-btn btn-cv">Currículo (PDF)</a>
     </nav>
 
@@ -362,3 +79,59 @@
               <p>Aplicação inspirada em sistemas de gestão ocupacional (NR-01/NR-15) com indicadores em tempo real, vínculo de EPI/CA e emissão de laudo limpo em PDF.</p>
             </div>
             <div class="links">
+              <a href="https://angel-borba.github.io/gestao-sst-laudos/" target="_blank" rel="noopener noreferrer">Testar Projeto →</a>
+              <a href="https://github.com/angel-borba/gestao-sst-laudos" target="_blank" rel="noopener noreferrer" class="repo">Código-fonte</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <h3>Analisador &amp; Gerador de Senhas</h3>
+              <p>Ferramenta de segurança desenvolvida em JavaScript puro com Web Crypto API para geração criptográfica e cálculo de entropia em tempo real.</p>
+            </div>
+            <div class="links">
+              <a href="https://angel-borba.github.io/gerador-senhas-seguras/" target="_blank" rel="noopener noreferrer">Testar Projeto →</a>
+              <a href="https://github.com/angel-borba/gerador-senhas-seguras" target="_blank" rel="noopener noreferrer" class="repo">Código-fonte</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="formacao">
+        <h2>Formação &amp; Certificações</h2>
+        <div class="cards">
+          <article class="card">
+            <div>
+              <span class="badge">2025 – 2027 • Em andamento</span>
+              <h3>Análise e Desenvolvimento de Sistemas</h3>
+              <p>UniFatecie — Lógica de programação, engenharia de software, banco de dados e desenvolvimento web.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="badge">Formação Técnica &amp; Experiência</span>
+              <h3>Técnico em Segurança do Trabalho</h3>
+              <p>Análise de riscos, auditoria de processos, conformidade legal e prevenção aplicada à tecnologia.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="badge">2010 • EPI Escola Técnica</span>
+              <h3>Manutenção de Computadores</h3>
+              <p>Montagem, diagnóstico de hardware, sistemas operacionais, redes locais e manutenção preventiva.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Desenvolvido por Angel Borba • São Leopoldo, RS - 2026</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
