@@ -158,10 +158,15 @@ h2 {
   border: 1px solid #334155;
   border-radius: 14px;
   padding: 26px 28px;
-  margin-bottom: 42px;
+  margin-bottom: 48px;
   display: flex;
   flex-direction: column;
   gap: 14px;
+  transition: border-color 0.2s;
+}
+
+.about-box:hover {
+  border-color: var(--cyan);
 }
 
 .about-box p {
